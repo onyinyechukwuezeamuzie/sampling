@@ -40,26 +40,85 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#`2
 
 Describe the purpose of your survey:
-```
-write your answer here...
+ The purpose of this survey is to determine the motivation behind the recent high turnover rates among entry and lower level employees across many departments in our company. The data collected will enable us gain more insights regarding this high turnover and also discover the changes that are needed so as to improve employee satisfaction. 
+
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
+Target population: includes all current entry and lower-level employees in the company and all entry and lower-level employees that have voluntarily left the company within the past six months. 
 ```
-write your answer here...
-```
+Sampling frame: The HR database containing the contact information of  current entry and lower-level employees; and exit records dtabase of HR containing forwarding contact information of former entry and lower-level employeees who left voluntarily in the past six months. 
+
+sampling units: individual employees within the sampling frame.
+
+overall sampling strategy: to collect the data needed in this survey, we will adopt a census method for all current entry and lower-level employees. this means that every individual employee in this group will be invited to complete the survey. This  will help us ensure maximum input since there aren't so many of them. For the entry and lowwer-level employees that have voluntarily left in the past six months, we will be adopting a convenience sampling method that is based on employees who provided a personal email address upon exiting the company. it is important to sample former employees since we can expect that those who fill the survey will be more open to providing candid and honest feedback about their experiences at the company being that they no longer work our company and therefore have no fear of professional repercussions. They will provide direct insight into specific issues that caused them to leave which current employees might be hesitant to mention for fear of any form of retaliation.  If they have started new jobs, they would also be able to directly provide insights by comparing their experiences at their new company with experiences that had while working with us. In sum, we would get as many inputs as possible and also have a clear list of specific issues to target when cretaing and implementing reforms that will bring about employee satisfaction in our company.  The entire survey will be anonymous without personal identiiers and responses will not be linked to individual respondents ensure maximum input. 
 
 Your 5-10 question survey:
+We value your honest feedback. We invite you to complete this survey by circling  the option that best applies to you. There are also spaces for you to note things not included among the options. This survey is completely anonymous and will help us understand how to improve employee satisfaction and make our company a better place to work in general. 
+
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
+1. How long were you employed / have you been employed at this company?
+    a.  Less than 6 months
+    b.  6 months to 1 year
+    c.  1 to 2 years
+    d.  2 to 3 years
+    e.  More than 3 years
+2. On a scale of 1 (Very Dissatisfied) to 5 (Very Satisfied), how satisfied are/were you with your current/past roles and responsibilities?
+    a.  1 (Very Dissatisfied)
+    b.  2 (Dissatisfied)
+    c.  3 (Neutral)
+    d.  4 (Satisfied)
+    e.  5 (Very Satisfied)
+
+3. Which of the following factors contributed most significantly to your decision to stay or leave the company? (Select up to 5) 
+    a.  Remuneration/Compensation
+    b.  Opportunities for career advancement
+    c.  Relationship with direct manager/supervisor
+    d.  Work-life balance
+    e.  Company culture and environment
+    f.  Workload/Hours required
+    g.  Benefits (Health, retirement, etc.)
+    h.  Professional development/Training opportunities
+    i.  Lack of recognition
+    j.  Other (Please sppecify)
+
+4. Please rate the following aspects of the company culture and overall work environment:
+Aspect                                   Poor        Fair       Good        Excellent          Collaboration
+
+Mutual respect among colleagues
+
+Communication from leadership
+
+Recognition for hard/excellent  work
+
+collaboration
+
+Building morale of employees
+
+Work-life balance
+
+Mentorship
+
+
+5. If you could implement one change in your department or the company immediately, what would it be? (Open Text Answer)
+_______________________________________________________
+
+6. Do you feel you are/were  very happy to work in this company? Please choose from a scale of 1(not at all!)  - 5(very much so!)
+a.  1 (not at all!)
+b.  2 (I wouldn't really say so)
+c.  3. (I'm neutral)
+d.  4. (I would say so)
+e.  5. (very much so!)
+
+Bibliography/works consulted
+Tatel, Corey &  Wigert, Ben 2024. 42% of Employee Turnover Is Preventable but Often Ignored. Retrieved from https://www.gallup.com/workplace/646538/employee-turnover-preventable-often-ignored.aspx#:~:text=a%20new%20job.-,%25,employment%20in%20the%20first%20place.
+
+Boost Employee Retention Through Engagement Surveys and Exit Interviews. An article wriiten by People Corporation. Retrieved on 01-07 2026 from https://www.peoplecorporation.com/insights/articles/boost-employee-retention-through-engagement-surveys-and-exit-interviews/
+
+
 7. write your question here... (optional)
 8. write your question here... (optional)
 9. write your question here... (optional)
@@ -73,7 +132,36 @@ Identify and describe survey features:
 ```
 write your answer here
 ```
+1. Sample type: stratified probaility sampling: the sampling frame (see below) was stratified according to geographic regions yielding a total of 27 strata. Each record in the sampling frame was assigned to a stratum within its province. A simple random sample without replacement was then selected in each stratum.
+replacement of records was next selected in each stratum.
 
+2. Sample size: target sample size was 20,000 while the actual number of respondents was 16,149. Sample size refers to the number of individuals or populationthat are selected from  the target population to be included in the survey. 
+
+3. Target population: all persons 15 years of age and older living in the ten provinces excluding residents of the Yukon, Northwest Territories, and Nunavut and full-time residents of institutions.
+
+4. Sampling frame: Lists of telephone numbers of persons aged 15 and above living in the ten provinces(with the exclusions) in use (both landline and cellular) that are available to Statistics Canada from various sources (Telephone companies, Census of population, etc), and the list of all dwellings within the ten provinces. 
+
+5. Survey mode(s) Questionnaires which were either administered via the telephone or self-collected electronically by some participants online. 
+
+6. Timeline: Data collection took place from September 4 and December 28, 2018. The period in which the survey was conducted.
+
+7. Response rate: the  overall response rate was 41.9% This is the rate of responses collected from the sample size.
+
+8. Weights: Sampling weight is the number of population units taht a given unit in the sampling represents. Different stages of weighting were done for in this survey. A simple random sample of telephone records was selected in each stratum(as listed in 1 above (i.e sample type)) . Hence, each record within a stratum has an equal probability of selection. This yielded an initial household weight which was then further adjusted according to different factors such as out-of-scope responses, responses to some initial questions in the questionnare, etc to finally arrive at a person weight. 
+
+9. Data processing: Data processing is used to transform survey responses obtained during collection into a form that is ready for data analysis. Responses to survey questions were entered directly into computers by respondents who self-completed the electronic questionnaire (rEQ) and by interviewers who completed interviewers with respondents by telephone (iEQ). Some portions of the questionnaire allowed for written responsesand these responses were coded into existing categories or grouped into new categories or left in other-specify where not matching category could be found or created.
+
+10. Cleaning, imputation, etc: Electronic files containing the daily transmissions of completed respondent survey records were combined to create a raw survey file. Some responses were dropped from the data based on certain thresholds such as missing or incorrect information, etc., and whether the answers to certain questions in the questionnaire were considered "out-of-path".  Imputation is the process used to supply valid values for  variables that have been singled out for a  a change either because the information is valid or because it is missing.  Donor imputation was used to fill in missing data for some item and partial non-response.
+
+11. Sources of error: for sampling error, the entire frame population was not used, a given sample was used and this is type of error is not unaovoidable. For non-sampling error, sources include non-responses, selection bias presented by the so-called "out-of-scope questions", specifically the ones described as not on path. It was not clear what was the basis for tagging these responses as not being on path. In addition, the exclusion of residents from certain areas and full time residents of institutions from the sampling also constitute a source of non-sampling error.
+
+12. Limitations, known biases, etc residents of the Yukon, Northwest Territories and Nunavut and full time residents of institutions were not sampled, the questionnaire was too long and cumbersome to read. 
+
+13. Link to documentation and any additional sources used
+
+https://www150.statcan.gc.ca/n1/en/catalogue/45250011
+https://volunteer.ca/wp-content/uploads/2024/06/Volunteer_Canada_GSS-GVP_June-14_EN.pdf
+https://abacus.library.ubc.ca/file.xhtml?persistentId=hdl:11272.1/AB2/GBFDYG/FF7L7T
 ## Rubric
 
 -	All required components are present and complete **Complete / Incomplete**
